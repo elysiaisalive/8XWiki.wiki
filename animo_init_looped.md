@@ -10,6 +10,6 @@ animo_init_looped( sprite, animation_speed, _repeats, _start_frame );
 ```GML
 currentAnimation = animo_init_looped( sprSprite, 0.25, -1, 0 );
 // OR
-// This will looped 9 times because repeats start at 0.
+// This will loop 9 times because repeats start at 0.
 currentAnimation = animo_init_looped( sprSprite, 0.25, 8, 0 );
 ```
