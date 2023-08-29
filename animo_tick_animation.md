@@ -17,5 +17,6 @@ animo_tick_animation( scope, animo_struct_ref, variable_name );
 
 This will tick the animo animation in the variable 'currentAnimation' and modify the 'animIndex' variable for drawing and other logic.
 ```GML
+// Step Event
 animo_tick_animation( self.id, "currentAnimation", "animIndex" );
 ```
