@@ -18,7 +18,7 @@ currentAnimation = animo_init_finite( sprSprite, 0.25, 0 );
 ```GML
 new cAnimo {
     sprite : sprite,
-    animType :  ANIMO_TYPE.FINITE,
+    animType : ANIMO_TYPE.FINITE,
     animSpeed : animation_speed,
     animStartIndex : _start_frame
 }
