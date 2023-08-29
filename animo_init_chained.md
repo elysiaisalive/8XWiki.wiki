@@ -7,8 +7,9 @@ animo_init_chained( sprite, end_animation, animation_speed, _repeats, _start_fra
 ```
 
 **Example Usage:**
+
+This will intialize two animations, 'current' and 'next'. When the animation 'current' is finished, it will swap to 'next'.
 ```GML
-// This will intialize two animations, 'current' and 'next'. When the animation 'current' is finished, it will swap to 'next'.
 next = animo_init_looped( sprSprite2, 0.25, -1, 0 );
 current = animo_init_chained( sprSprite, nextAnimation, 0.25, 0, 0 );
 ```
