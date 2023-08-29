@@ -9,3 +9,4 @@ animo_init_finite( sprite, animation_speed, _start_frame );
 **Example Usage:**
 ```GML
 currentAnimation = animo_init_finite( sprSprite, 0.25, 0 );
+```
