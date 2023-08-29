@@ -1,5 +1,5 @@
 # animo_tick_animation
-**animo_tick_animation( instance_id, string, string )**
+## animo_tick_animation( instance_id, string, string )
 
 This function is used to perform all the logic of animo animations. It takes 3 arguments; _scope_, _animo_struct_ref_ and _variable_name_
 
