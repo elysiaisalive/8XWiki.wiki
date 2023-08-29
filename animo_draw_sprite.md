@@ -17,5 +17,6 @@ animo_draw_sprite( scope, animo_struct_ref, variable_name );
 
 This will draw the animo animation in 'currentAnimation' with image_index of 'animIndex'.
 ```GML
+// Draw Event
 animo_draw_sprite( self.id, "currentAnimation", "animIndex", x, y );
 ```
