@@ -1,0 +1,11 @@
+# animo_init_finite
+###  {sprite_asset}, {float}, {integer}
+This function can be used to initialize an animation with the type 'Finite'. Finite animations only animate once and then play a callback on reaching their end frame index.
+
+```GML
+animo_init_finite( sprite, animation_speed, _start_frame );
+```
+
+**Example Usage:**
+```GML
+currentAnimation = animo_init_finite( sprSprite, 0.25, 0 );
