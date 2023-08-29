@@ -18,7 +18,7 @@ currentAnimation = animo_init_looped( sprPerson, 0.25, -1, 0 );
 ```
 
 Now that we have defined our animation, we can move on to the Step Event.
-In our step event we are going to be using the function [animo_tick_animation]( https://github.com/Dappermang/8XLib/wiki/animo_tick_animation ) in order to tick the animation.
+In our step event we are going to be using [animo_tick_animation]( https://github.com/Dappermang/8XLib/wiki/animo_tick_animation ) in order to tick the animation.
 ```GML
 // Step Event
 animo_tick_animation( self.id, "currentAnimation", "frameIndex" );
