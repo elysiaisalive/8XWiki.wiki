@@ -1,5 +1,5 @@
 # Modules
-* [Animo](https://github.com/Dappermang/8XLib/wiki/Animo-Home)
+* [Basic Setup](https://github.com/Dappermang/8XLib/wiki/Basic-Setup)
 * [animo_init_finite](https://github.com/Dappermang/8XLib/wiki/animo_init_finite)
 * [animo_init_looped](https://github.com/Dappermang/8XLib/wiki/animo_init_looped)
 * [animo_init_chained](https://github.com/Dappermang/8XLib/wiki/animo_init_chained)
