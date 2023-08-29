@@ -1,5 +1,4 @@
 # Basic Usage Guide
-Animo intends to make animation in-code in GameMaker far easier and far simpler than it currently is. Instead of manually checking for sprites and indexes and flooring etc, Animo seeks to flatten and simplify the process so that your animation logic is easier to read.
 
 This basic usage guide will assume that you already have an object set up with your basic create, step and draw events.
 To begin using Animo, you will need to define 2 main variables in your create event, which we will be dubbing _**currentAnimation**_ and **_frameIndex_**.
