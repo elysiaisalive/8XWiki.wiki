@@ -7,9 +7,9 @@ animo_init_looped( sprite, animation_speed, _repeats, _start_frame );
 ```
 
 **Example Usage:**
+
+// This will initialize one animation that indefinitely loops, and one that loops 9 times.
 ```GML
-currentAnimation = animo_init_looped( sprSprite, 0.25, -1, 0 );
-// OR
-// This will loop 9 times because repeats start at 0.
-currentAnimation = animo_init_looped( sprSprite, 0.25, 8, 0 );
+loop_forever = animo_init_looped( sprSprite, 0.25, -1, 0 );
+loop_nine = animo_init_looped( sprSprite, 0.25, 8, 0 );
 ```
