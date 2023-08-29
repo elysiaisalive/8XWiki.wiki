@@ -1,7 +1,7 @@
 # animo_draw_sprite
 ## animo_draw_sprite( instance_id, struct, string, float, float )
 
-This function is used to draw animo animations. It takes 3 arguments; _scope_, _animo_struct_ref_ and _variable_name_
+This function is used to draw animo animations. It takes 3 arguments to function properly; _scope_, _animo_struct_ref_ and _variable_name_
 
 **scope** must be a valid instance ID.
 
