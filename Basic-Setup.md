@@ -32,6 +32,8 @@ You can use either [animo_draw_sprite]( https://github.com/Dappermang/8XLib/wiki
 animo_draw_sprite( self.id, "currentAnimation", "frameIndex", x, y );
 ```
 
+These are just the basics and this guide doesn't cover things like per-frame callbacks, end-animation callbacks and chained animations.
+
 For the individual function documentation:
 * [animo_init_finite]( https://github.com/Dappermang/8XLib/wiki/animo_init_finite )
 * [animo_init_looped]( https://github.com/Dappermang/8XLib/wiki/animo_init_looped )
