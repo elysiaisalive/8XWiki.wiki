@@ -1,5 +1,6 @@
 # animo_init_looped
-## animo_init_looped( sprite_asset, float, integer, integer )
+## animo_init_looped( sprite_asset, float, integer, integer ) -> struct
+**Returns a new animo animation struct.**
 
 This function can be used to initialize an animation with the type 'Looped'. Looped animations animate indefinitely or for a specified amount of iterations. When specifying a repeat amount, make sure to always take into account that the loops will always start at 0. So 7 repeats will actually be 8.
 
