@@ -9,7 +9,7 @@ animo_init_finite( sprite, animation_speed, _start_frame );
 
 **Example Usage:**
 
-This will initialize an animation that animates once and then resides at its start index.
+This will initialize an animation that animates once.
 ```GML
 currentAnimation = animo_init_finite( sprSprite, 0.25, 0 );
 ```
