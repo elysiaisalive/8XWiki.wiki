@@ -14,19 +14,21 @@ frameIndex = 0;
 
 We can define a new Animo animation by using one of the animo_init functions. We will start with a basic looped animation.
 ```GML
-// Create
+// Create Event
 currentAnimation = animo_init_looped( sprPerson, 0.25, -1, 0 );
 ```
 
 Now that we have defined our animation, we can move on to the Step Event.
 In our step event we are going to be using the function [animo_tick_animation]( https://github.com/Dappermang/8XLib/wiki/animo_tick_animation ) in order to tick the animation.
 ```GML
+// Step Event
 animo_tick_animation( self.id, "currentAnimation", "frameIndex" );
 ```
 
 Now that we are ticking our animation we get to draw it!
 You can use either [animo_draw_sprite]( https://github.com/Dappermang/8XLib/wiki/animo_draw_sprite ) or [animo_draw_sprite_ext]( https://github.com/Dappermang/8XLib/wiki/animo_draw_sprite_ext ), all depending on your needs.
 ```GML
+// Draw Event
 animo_draw_sprite( self.id, "currentAnimation", "frameIndex", x, y );
 ```
 
