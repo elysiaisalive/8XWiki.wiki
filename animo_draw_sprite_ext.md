@@ -1,5 +1,5 @@
 # animo_draw_sprite_ext
-## animo_draw_sprite_ext( instance_id, struct, string, float, float, float, float, float, hex-colour, float  )
+### animo_draw_sprite_ext( instance_id, struct, string, float, float, float, float, float, hex-colour, float  )
 
 This function is used to draw animo animations. It takes 3 arguments to function properly; _scope_, _animo_struct_ref_ and _variable_name_
 
