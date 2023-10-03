@@ -17,7 +17,7 @@ currentAnimation = animo_get_animation( "Character1", "walking" );
 global.__animoAnimationMap {
   character1 : {
     animations : 
-    walking : {//Animation Data}
+      walking : {//Animation Data}
   }
 }
 ```
