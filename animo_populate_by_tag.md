@@ -9,7 +9,7 @@ animo_populate_by_tag( tag_key );
 
 **Example Usage:**
 
-This will populate the 'Character1' entry with all the sprites that it is tagged with.
+This will populate the 'Character1' entry with all the sprite assets that contain 'Character1'.
 ```GML
 animo_populate_by_tag( "Character1" );
 ```
