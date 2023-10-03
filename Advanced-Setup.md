@@ -13,7 +13,9 @@ The next step is to start tagging any sprites you want **Bob** to use with the n
 
 Now that we have a character that exists in the global map, we can populate their entry with all your sprite assets tagged with **"Bob"**.
 
-We can use [animo_populate_by_tag]( https://github.com/Dappermang/8XLib/wiki/animo_populate_by_tag ) to accomplish this!
+We can use [animo_populate_by_tag](https://github.com/Dappermang/8XLib/wiki/animo_populate_by_tag) to accomplish this!
 ```GML
 animo_populate_by_tag( "Bob" );
 ```
+
+Now we have a character, **"Bob"**, who has all of his animations initialized. By default, all the animations are initialized as loops. You can get and then set animation properties by using [animo_get_animation](https://github.com/Dappermang/8XLib/wiki/animo_get_animation).
