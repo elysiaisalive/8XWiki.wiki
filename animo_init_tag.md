@@ -16,5 +16,5 @@ animo_init_tag( "Character1" );
 
 **Returns**
 ```GML
-returns true or false
+true or false
 ```
