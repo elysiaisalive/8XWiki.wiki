@@ -13,7 +13,7 @@ The next step is to start tagging any sprites you want **Bob** to use with the n
 
 Now that we have a character that exists in the global map, we can populate their entry with all your sprite assets tagged with **"Bob"**.
 
-We can use [animo_populate_by_tag]( https://github.com/Dappermang/8XLib/wiki/animo_tick_animation ) to accomplish this!
+We can use [animo_populate_by_tag]( https://github.com/Dappermang/8XLib/wiki/animo_populate_by_tag ) to accomplish this!
 ```GML
 animo_populate_by_tag( "Bob" );
 ```
