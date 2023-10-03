@@ -21,6 +21,6 @@ animo_populate_by_tag( "Bob" );
 Now we have a character, **"Bob"**, who has all of his animations initialized. By default, all the animations are initialized as loops. You can get and then set animation properties by using [animo_get_animation](https://github.com/Dappermang/8XLib/wiki/animo_get_animation).
 Here's an example:
 ```GML
-var _walking_animation = animo_get_animation( "Character1", "walking" );
+var _walking_animation = animo_get_animation( "Bob", "walking" );
 _walking_animation.animSpeed = 0.50;
 ```
