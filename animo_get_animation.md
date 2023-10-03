@@ -1,5 +1,5 @@
-# animo_tag_exists
-## animo_tag_exists( string, string )
+# animo_get_animation
+## animo_get_animation( string, string )
 
 This function is used to retrieve an entry from the global animation map.
 ```GML
