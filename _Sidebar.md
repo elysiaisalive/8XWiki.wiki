@@ -12,3 +12,4 @@
 ### Advanced
 * [Advanced Setup](https://github.com/Dappermang/8XLib/wiki/animo_init_tag)
 * [animo_init_tag](https://github.com/Dappermang/8XLib/wiki/animo_init_tag)
+* [animo_populate_by_tag](https://github.com/Dappermang/8XLib/wiki/animo_populate_by_tag)
