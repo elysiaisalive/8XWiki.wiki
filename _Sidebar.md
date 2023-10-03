@@ -15,3 +15,4 @@
 * [animo_populate_by_tag](https://github.com/Dappermang/8XLib/wiki/animo_populate_by_tag)
 * [animo_tag_exists](https://github.com/Dappermang/8XLib/wiki/animo_tag_exists)
 * [animo_animation_exists](https://github.com/Dappermang/8XLib/wiki/animo_animation_exists)
+* [animo_get_animation](https://github.com/Dappermang/8XLib/wiki/animo_get_animation)
