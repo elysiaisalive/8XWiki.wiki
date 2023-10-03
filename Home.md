@@ -2,4 +2,4 @@ Welcome to the 8XLib wiki! This will probably be pretty barren for a while, but 
 
 Check the sidebar for all documented modules for now!
 
-[Animo](https://github.com/Dappermang/8XLib/wiki#animo)
+[Animo](https://github.com/Dappermang/8XLib/wiki/Animo)
