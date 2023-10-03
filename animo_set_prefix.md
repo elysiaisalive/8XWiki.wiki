@@ -9,7 +9,7 @@ animo_set_prefix( _pattern );
 
 **Example Usage:**
 
-This will initialize a new entry into the global map with the name "Character1".
+This will set the naming prefix pattern to the new inputted one.
 ```GML
 animo_set_prefix( ["spr_", "spr"] );
 ```
