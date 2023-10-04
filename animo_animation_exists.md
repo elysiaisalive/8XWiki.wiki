@@ -1,5 +1,5 @@
-# animo_tag_exists
-## animo_tag_exists( string, string )
+# animo_animation_exists
+## animo_animation_exists( string, string )
 
 This function is used to check whether or not an entry exists in the global map.
 
