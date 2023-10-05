@@ -2,8 +2,8 @@
 ## Animo
 * [Info](https://github.com/Dappermang/8XLib/wiki/Animo)
 * [Animo Class](https://github.com/Dappermang/8XLib/wiki/Animo-Class)
-  * [GetSprite](https://github.com/Dappermang/8XLib/wiki/GetSprite)
-  * [GetAnimSpeed](https://github.com/Dappermang/8XLib/wiki/GetAnimSpeed)
+  * [GetSprite](https://github.com/Dappermang/8XLib/wiki/Animo-Class#getsprite)
+  * [GetAnimSpeed](https://github.com/Dappermang/8XLib/wiki/Animo-Class#getanimspeed)
 ###
 * [Basic Setup](https://github.com/Dappermang/8XLib/wiki/Basic-Setup)
 * [animo_init](https://github.com/Dappermang/8XLib/wiki/animo_init)
