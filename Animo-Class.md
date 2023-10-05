@@ -19,6 +19,7 @@ The Animo class has access to a few Setter and Getter methods that are used to c
 
 # Methods
 
+### Getters
 ## GetSprite
 
 This method will return an animations sprite.
