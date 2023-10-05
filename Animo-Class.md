@@ -119,12 +119,32 @@ cAnimo.frame[index][function];
 
 ## Setters
 
+### SetSprite
+This method will set an animations sprite.
+
+```GML
+animoAnimation.SetSprite( sprite_asset );
+```
+
+**Example Usage:**
+
+This will initialize a finite animation, and then immediately change the sprite to 'sprIdle'.
+```GML
+var animation = animo_init_finite( sprWalking, 0.15 );
+animation.SetSprite( sprIdle );
+```
+
+**Returns**
+```GML
+void
+```
+
 ### SetAnimSpeed
 
 This method will set an animations speed.
 
 ```GML
-animoAnimation.SetAnimSpeed();
+animoAnimation.SetAnimSpeed( anim_speed );
 ```
 
 **Example Usage:**
@@ -143,7 +163,7 @@ void
 This method will set an animations speed.
 
 ```GML
-animoAnimation.SetAnimType();
+animoAnimation.SetAnimType( ANIMO_TYPE );
 ```
 
 **Example Usage:**
@@ -163,7 +183,7 @@ void
 This method will set an animations repeat amount.
 
 ```GML
-animoAnimation.SetRepeats();
+animoAnimation.SetRepeats( repeats );
 ```
 
 **Example Usage:**
@@ -184,7 +204,7 @@ void
 This method will set the callback that will be performed on the desired frame.
 
 ```GML
-animoAnimation.SetFrameCallback();
+animoAnimation.SetFrameCallback( anon_function );
 ```
 
 **Example Usage:**
@@ -208,7 +228,7 @@ void
 This method will set the callback that will be performed when the animation ends.
 
 ```GML
-animoAnimation.SetAnimEndCallback();
+animoAnimation.SetAnimEndCallback( anon_function );
 ```
 
 **Example Usage:**
