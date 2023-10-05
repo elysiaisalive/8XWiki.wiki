@@ -160,7 +160,7 @@ void
 ```
 
 ### SetAnimType
-This method will set an animations speed.
+This method will set an animations type.
 
 ```GML
 animoAnimation.SetAnimType( ANIMO_TYPE );
