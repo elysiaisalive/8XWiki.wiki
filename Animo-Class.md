@@ -116,3 +116,28 @@ var animation_function = animoAnimation.GetFrameCallback();
 ```GML
 cAnimo.frame[index][function];
 ```
+
+## Setters
+
+### SetFrameCallback
+
+This method will set the callback that will be performed on the desired frame.
+
+```GML
+animoAnimation.SetFrameCallback();
+```
+
+**Example Usage:**
+
+This will make the 4th frame of the animation play a 'step' sound.
+```GML
+var animation = animo_init_finite( sprWalking, 0.15 );
+animation.SetFrameCallback( 5, function() {
+    audio_play_sound( sndStep, -1, false );
+} );
+```
+
+**Returns**
+```GML
+void
+```
