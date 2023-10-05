@@ -1,5 +1,5 @@
 # Animo Class
-## Animo Class
+## cAnimo
 
 ```GML
 // Default values of the class.
