@@ -56,3 +56,61 @@ var animation_speed = animoAnimation.GetAnimSpeed();
 ```GML
 cAnimo.animSpeed;
 ```
+
+
+## GetAnimType
+
+This method will return an animations type.
+
+```GML
+animoAnimation.GetAnimType();
+```
+
+**Example Usage:**
+
+```GML
+var animation_type = animoAnimation.GetAnimType();
+```
+
+**Returns**
+```GML
+cAnimo.animType;
+```
+
+## GetRepeats
+
+This method will return the amount of repeats an animation will perform if it is a chain or a loop.
+
+```GML
+animoAnimation.GetRepeats();
+```
+
+**Example Usage:**
+
+```GML
+var animation_repeats = animoAnimation.GetRepeats();
+```
+
+**Returns**
+```GML
+cAnimo.animRepeats;
+```
+
+## GetFrameCallback
+
+This method will return the function that is stored inside of the desired frame.
+
+```GML
+animoAnimation.GetFrameCallback();
+```
+
+**Example Usage:**
+
+```GML
+var animation_function = animoAnimation.GetFrameCallback();
+```
+
+**Returns**
+```GML
+cAnimo.frame[index][function];
+```
