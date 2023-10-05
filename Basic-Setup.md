@@ -1,6 +1,6 @@
 # Basic Usage Guide
 
-## Before you can start using Animo, it is **heavily** advised that you create some kind of initialize script at the very beginning of your game if you do not already. To start using Animo, you need to call [animo_init](https://github.com/Dappermang/8XLib/wiki/animo_init).
+**Before you can start using Animo, it is *heavily* advised that you create some kind of initialize script at the very beginning of your game if you do not already. To start using Animo, you need to call [animo_init](https://github.com/Dappermang/8XLib/wiki/animo_init).**
 
 This basic usage guide will assume that you already have an object set up with your basic create, step and draw events.
 To begin using Animo, you will need to define 2 main variables in your create event, which we will be dubbing _**currentAnimation**_ and **_frameIndex_**.
