@@ -10,7 +10,7 @@ animo_init();
 
 **Example Usage:**
 
-This will initialize an animation that animates once.
+This will initialize animo's global variables and default prefix trimming.
 ```GML
 animo_init();
 ```
