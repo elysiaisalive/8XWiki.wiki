@@ -19,24 +19,23 @@ The Animo class has access to a few Setter and Getter methods that are used to c
 
 # Methods
 
-## GetAnimSpeed
+## GetSprite
 
-This method will return an animations speed.
+This method will return an animations sprite.
 
 ```GML
-animoAnimation.GetAnimSpeed();
+animoAnimation.GetSprite();
 ```
 
 **Example Usage:**
 
-This will initialize an animation that animates once.
 ```GML
-var animation_speed= animoAnimation.GetAnimSpeed();
+var animation_sprite = animoAnimation.GetSprite();
 ```
 
 **Returns**
 ```GML
-cAnimo.animSpeed;
+cAnimo.sprite;
 ```
 
 ## GetAnimSpeed
@@ -49,9 +48,8 @@ animoAnimation.GetAnimSpeed();
 
 **Example Usage:**
 
-This will initialize an animation that animates once.
 ```GML
-var animation_speed= animoAnimation.GetAnimSpeed();
+var animation_speed = animoAnimation.GetAnimSpeed();
 ```
 
 **Returns**
