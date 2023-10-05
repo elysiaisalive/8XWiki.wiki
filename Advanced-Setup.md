@@ -9,7 +9,7 @@ Let's start with initializing a character. Let's call him **'Bob'**.
 animo_init_tag( "Bob" );
 ```
 
-The next step is to start tagging any sprites you want **Bob** to use with the name. Animo is case-insensitive so you only need to worry about spelling. 
+The next step is to start tagging any sprites you want **Bob** to use with the name. Animo is **case-insensitive** so you only need to worry about spelling. 
 
 Now that we have a character that exists in the global map, we can populate their entry with all your sprite assets tagged with **"Bob"**.
 
