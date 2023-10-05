@@ -19,8 +19,9 @@ The Animo class has access to a few Setter and Getter methods that are used to c
 
 # Methods
 
-### Getters
-## GetSprite
+## Getters
+
+### GetSprite
 
 This method will return an animations sprite.
 
@@ -39,7 +40,7 @@ var animation_sprite = animoAnimation.GetSprite();
 cAnimo.sprite;
 ```
 
-## GetAnimSpeed
+### GetAnimSpeed
 
 This method will return an animations speed.
 
@@ -59,7 +60,7 @@ cAnimo.animSpeed;
 ```
 
 
-## GetAnimType
+### GetAnimType
 
 This method will return an animations type.
 
@@ -78,7 +79,7 @@ var animation_type = animoAnimation.GetAnimType();
 cAnimo.animType;
 ```
 
-## GetRepeats
+### GetRepeats
 
 This method will return the amount of repeats an animation will perform if it is a chain or a loop.
 
@@ -97,7 +98,7 @@ var animation_repeats = animoAnimation.GetRepeats();
 cAnimo.animRepeats;
 ```
 
-## GetFrameCallback
+### GetFrameCallback
 
 This method will return the function that is stored inside of the desired frame.
 
