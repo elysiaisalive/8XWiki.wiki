@@ -16,3 +16,45 @@ cAnimo() {
 ```
 
 The Animo class has access to a few Setter and Getter methods that are used to customize properties such as per-frame callbacks, animation end callbacks, and even switching the type. They are all documented in this section.
+
+# Methods
+
+## GetAnimSpeed
+
+This method will return an animations speed.
+
+```GML
+animoAnimation.GetAnimSpeed();
+```
+
+**Example Usage:**
+
+This will initialize an animation that animates once.
+```GML
+var animation_speed= animoAnimation.GetAnimSpeed();
+```
+
+**Returns**
+```GML
+cAnimo.animSpeed;
+```
+
+## GetAnimSpeed
+
+This method will return an animations speed.
+
+```GML
+animoAnimation.GetAnimSpeed();
+```
+
+**Example Usage:**
+
+This will initialize an animation that animates once.
+```GML
+var animation_speed= animoAnimation.GetAnimSpeed();
+```
+
+**Returns**
+```GML
+cAnimo.animSpeed;
+```
