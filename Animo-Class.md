@@ -1,4 +1,5 @@
-# Animo Class Methods
+# cAnimo
+## cAnimo
 
 ```GML
 // Default values of the class.
