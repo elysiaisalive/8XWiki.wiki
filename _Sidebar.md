@@ -8,6 +8,8 @@
     * [GetAnimType](https://github.com/Dappermang/8XLib/wiki/Animo-Class#getanimtype)
     * [GetRepeats](https://github.com/Dappermang/8XLib/wiki/Animo-Class#getrepeats)
     * [GetFrameCallback](https://github.com/Dappermang/8XLib/wiki/Animo-Class#getframecallback)
+  * [Setters](https://github.com/Dappermang/8XLib/wiki/Animo-Class#setters)
+    * [SetFrameCallback](https://github.com/Dappermang/8XLib/wiki/Animo-Class#setframecallback)
 ###
 * [Basic Setup](https://github.com/Dappermang/8XLib/wiki/Basic-Setup)
   * [animo_init](https://github.com/Dappermang/8XLib/wiki/animo_init)
