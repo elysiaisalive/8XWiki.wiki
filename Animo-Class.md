@@ -4,14 +4,14 @@
 ```GML
 // Default values of the class.
 cAnimo() {
-    sprite = -1; // Asset index of the sprite
-    frames = []; // The frame array
-    currentIterations = 0; // How many times we already have looped.
-    animRepeats = 0;       // How many times we will loop.
-    animNext = undefined; // Struct reference of next animation.
-    animType = ANIMO_TYPE.FINITE; // The animation type
-    animSpeed = 0; // Animation speed
-    animStartIndex = 0; // The animation start index
+    sprite = -1;                   // Asset index of the sprite
+    frames = [];                   // The frame array
+    currentIterations = 0;         // How many times we already have looped.
+    animRepeats = 0;               // How many times we will loop.
+    animNext = undefined;          // Struct reference of next animation.
+    animType = ANIMO_TYPE.FINITE;  // The animation type
+    animSpeed = 0;                 // Animation speed
+    animStartIndex = 0;            // The animation start index
 }
 ```
 
