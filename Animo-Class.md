@@ -119,6 +119,66 @@ cAnimo.frame[index][function];
 
 ## Setters
 
+### SetAnimSpeed
+
+This method will set an animations speed.
+
+```GML
+animoAnimation.SetAnimSpeed();
+```
+
+**Example Usage:**
+
+```GML
+var animation = animo_init_finite( sprWalking, 0.15 );
+animation.SetAnimSpeed( 0.75 );
+```
+
+**Returns**
+```GML
+void
+```
+
+### SetAnimType
+This method will set an animations speed.
+
+```GML
+animoAnimation.SetAnimType();
+```
+
+**Example Usage:**
+
+This will initialize a finite animation, and then immediately change the type to a loop.
+```GML
+var animation = animo_init_finite( sprWalking, 0.15 );
+animation.SetAnimType( ANIMO_TYPE.LOOPED );
+```
+
+**Returns**
+```GML
+void
+```
+
+### SetRepeats
+This method will set an animations repeat amount.
+
+```GML
+animoAnimation.SetRepeats();
+```
+
+**Example Usage:**
+
+This will initialize a looped animation, and then set its repeat amount to 5.
+```GML
+var animation = animo_init_looped( sprSpinning, 0.25, 0 );
+animation.SetRepeats( 5 );
+```
+
+**Returns**
+```GML
+void
+```
+
 ### SetFrameCallback
 
 This method will set the callback that will be performed on the desired frame.
@@ -134,6 +194,30 @@ This will make the 4th frame of the animation play a 'step' sound.
 var animation = animo_init_finite( sprWalking, 0.15 );
 animation.SetFrameCallback( 5, function() {
     audio_play_sound( sndStep, -1, false );
+} );
+```
+
+**Returns**
+```GML
+void
+```
+
+
+### SetAnimEndCallback
+
+This method will set the callback that will be performed when the animation ends.
+
+```GML
+animoAnimation.SetAnimEndCallback();
+```
+
+**Example Usage:**
+
+When the animation ends, it will change the objects state.
+```GML
+var animation = animo_init_finite( sprDeathAnimation, 0.35 );
+animation.SetAnimEndCallback( function() {
+    state = STATE_DEAD;
 } );
 ```
 
