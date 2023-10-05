@@ -21,7 +21,7 @@ The Animo class has access to a few Setter and Getter methods that are used to c
 
 ## Getters
 
-### GetSprite()
+### GetSprite
 
 This method will return an animations sprite.
 
@@ -40,7 +40,7 @@ var animation_sprite = animoAnimation.GetSprite();
 cAnimo.sprite;
 ```
 
-### GetAnimSpeed()
+### GetAnimSpeed
 
 This method will return an animations speed.
 
@@ -60,7 +60,7 @@ cAnimo.animSpeed;
 ```
 
 
-### GetAnimType()
+### GetAnimType
 
 This method will return an animations type.
 
@@ -79,7 +79,7 @@ var animation_type = animoAnimation.GetAnimType();
 cAnimo.animType;
 ```
 
-### GetRepeats()
+### GetRepeats
 
 This method will return the amount of repeats an animation will perform if it is a chain or a loop.
 
@@ -98,7 +98,7 @@ var animation_repeats = animoAnimation.GetRepeats();
 cAnimo.animRepeats;
 ```
 
-### GetFrameCallback()
+### GetFrameCallback
 
 This method will return the function that is stored inside of the desired frame.
 
@@ -119,7 +119,7 @@ cAnimo.frame[index][function];
 
 ## Setters
 
-### SetSprite( sprite_asset )
+### SetSprite
 This method will set an animations sprite.
 
 ```GML
@@ -139,12 +139,12 @@ animation.SetSprite( sprIdle );
 void
 ```
 
-### SetAnimSpeed( float )
+### SetAnimSpeed
 
 This method will set an animations speed.
 
 ```GML
-animoAnimation.SetAnimSpeed( anim_speed );
+animoAnimation.SetAnimSpeed( float );
 ```
 
 **Example Usage:**
@@ -159,7 +159,7 @@ animation.SetAnimSpeed( 0.75 );
 void
 ```
 
-### SetAnimType( enum )
+### SetAnimType
 This method will set an animations speed.
 
 ```GML
@@ -179,11 +179,11 @@ animation.SetAnimType( ANIMO_TYPE.LOOPED );
 void
 ```
 
-### SetRepeats( integer )
+### SetRepeats
 This method will set an animations repeat amount.
 
 ```GML
-animoAnimation.SetRepeats( repeats );
+animoAnimation.SetRepeats( integer );
 ```
 
 **Example Usage:**
@@ -199,7 +199,7 @@ animation.SetRepeats( 5 );
 void
 ```
 
-### SetFrameCallback( function )
+### SetFrameCallback
 
 This method will set the callback that will be performed on the desired frame.
 
@@ -223,7 +223,7 @@ void
 ```
 
 
-### SetAnimEndCallback( function )
+### SetAnimEndCallback
 
 This method will set the callback that will be performed when the animation ends.
 
