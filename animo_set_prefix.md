@@ -1,9 +1,10 @@
 # animo_set_prefix
 ## animo_set_prefix( array )
 
-**By default, Animo is set-up to deal with prefixes 'spr' and 'spr_'.**
+**By default, Animo is set-up to trim prefixes 'spr' and 'spr_' from asset names.**
 
-This function is used to set the prefix pattern that Animo will use when adding animations. This is intended so you don't have to worry about inputting 'spr_character_animation' as a tag.
+This function is used to set the prefix pattern that Animo will use when adding animations. This function essentially trims the sprite name "spr_sprite" to "sprite". Animo will ONLY trim the first instance of a prefix that it finds.
+
 
 ```GML
 animo_set_prefix( _pattern );
