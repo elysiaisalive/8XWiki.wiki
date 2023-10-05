@@ -9,9 +9,9 @@ animo_init_tag( tag_key );
 
 **Example Usage:**
 
-This will initialize a new entry into the global map with the name "Character1".
+This will initialize a new entry into the global map with the name "Bob".
 ```GML
-animo_init_tag( "Character1" );
+animo_init_tag( "Bob" );
 ```
 
 **Returns**
