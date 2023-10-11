@@ -1,5 +1,5 @@
-# animo_set_prefix
-## animo_set_prefix( array )
+# animo_prefix_set
+## animo_prefix_set( array )
 
 **By default, Animo is set-up to trim prefixes 'spr' and 'spr_' from asset names.**
 
@@ -7,14 +7,14 @@ This function is used to set the prefix pattern that Animo will use when adding 
 
 
 ```GML
-animo_set_prefix( _pattern );
+animo_prefix_set( _pattern );
 ```
 
 **Example Usage:**
 
 This will set the naming prefix pattern to the new inputted one.
 ```GML
-animo_set_prefix( ["spr_", "spr"] );
+animo_prefix_set( ["spr_", "spr"] );
 ```
 
 **Returns**
