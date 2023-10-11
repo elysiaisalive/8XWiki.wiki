@@ -25,7 +25,7 @@
   * [animo_draw_sprite_ext](https://github.com/Dappermang/8XLib/wiki/animo_draw_sprite_ext)
 ###
 * [Advanced Functions](https://github.com/Dappermang/8XLib/wiki/Advanced-Setup)
-  * [animo_set_prefix](https://github.com/Dappermang/8XLib/wiki/animo_set_prefix)
+  * [animo_prefix_set](https://github.com/Dappermang/8XLib/wiki/animo_prefix_set)
   * [animo_init_tag](https://github.com/Dappermang/8XLib/wiki/animo_init_tag)
   * [animo_populate_by_tag](https://github.com/Dappermang/8XLib/wiki/animo_populate_by_tag)
   * [animo_tag_exists](https://github.com/Dappermang/8XLib/wiki/animo_tag_exists)
