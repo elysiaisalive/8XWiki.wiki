@@ -26,7 +26,7 @@
 ###
 * [Advanced Functions](https://github.com/Dappermang/8XLib/wiki/Advanced-Setup)
   * [animo_prefix_set](https://github.com/Dappermang/8XLib/wiki/animo_prefix_set)
-  * [animo_init_tag](https://github.com/Dappermang/8XLib/wiki/animo_init_tag)
+  * [animo_add_entry](https://github.com/Dappermang/8XLib/wiki/animo_add_entry)
   * [animo_populate_by_tag](https://github.com/Dappermang/8XLib/wiki/animo_populate_by_tag)
   * [animo_tag_exists](https://github.com/Dappermang/8XLib/wiki/animo_tag_exists)
   * [animo_animation_exists](https://github.com/Dappermang/8XLib/wiki/animo_animation_exists)
