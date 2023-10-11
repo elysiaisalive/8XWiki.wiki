@@ -1,6 +1,6 @@
 # Basic Usage Guide
 
-**Before you start using Animo, it is *heavily* advised that you create some kind of initialize script at the very beginning of your game if you do not already.**
+**Before you start using Animo, it is *heavily* advised that you create some kind of initialize script at the very beginning of your game to hold all of the animo_init_character() functions if you do not already.**
 
 This basic usage guide will assume that you already have an object set up with your basic create, step and draw events.
 To begin using Animo, you will need to define 2 main variables in your create event, which we will be dubbing _**currentAnimation**_ and **_frameIndex_**.
