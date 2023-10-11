@@ -16,7 +16,6 @@
     * [SetFrameCallback](https://github.com/Dappermang/8XLib/wiki/Animo-Class#setframecallback)
 ###
 * [Basic Functions](https://github.com/Dappermang/8XLib/wiki/Basic-Setup)
-  * [animo_init](https://github.com/Dappermang/8XLib/wiki/animo_init)
   * [animo_init_finite](https://github.com/Dappermang/8XLib/wiki/animo_init_finite)
   * [animo_init_looped](https://github.com/Dappermang/8XLib/wiki/animo_init_looped)
   * [animo_init_chained](https://github.com/Dappermang/8XLib/wiki/animo_init_chained)
