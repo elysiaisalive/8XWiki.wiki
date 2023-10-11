@@ -15,7 +15,7 @@
     * [SetRepeats](https://github.com/Dappermang/8XLib/wiki/Animo-Class#setrepeats)
     * [SetFrameCallback](https://github.com/Dappermang/8XLib/wiki/Animo-Class#setframecallback)
 ###
-* [Basic Setup](https://github.com/Dappermang/8XLib/wiki/Basic-Setup)
+* [Basic Functions](https://github.com/Dappermang/8XLib/wiki/Basic-Setup)
   * [animo_init](https://github.com/Dappermang/8XLib/wiki/animo_init)
   * [animo_init_finite](https://github.com/Dappermang/8XLib/wiki/animo_init_finite)
   * [animo_init_looped](https://github.com/Dappermang/8XLib/wiki/animo_init_looped)
@@ -24,7 +24,7 @@
   * [animo_draw_sprite](https://github.com/Dappermang/8XLib/wiki/animo_draw_sprite)
   * [animo_draw_sprite_ext](https://github.com/Dappermang/8XLib/wiki/animo_draw_sprite_ext)
 ###
-* [Advanced Setup](https://github.com/Dappermang/8XLib/wiki/Advanced-Setup)
+* [Advanced Functions](https://github.com/Dappermang/8XLib/wiki/Advanced-Setup)
   * [animo_set_prefix](https://github.com/Dappermang/8XLib/wiki/animo_set_prefix)
   * [animo_init_tag](https://github.com/Dappermang/8XLib/wiki/animo_init_tag)
   * [animo_populate_by_tag](https://github.com/Dappermang/8XLib/wiki/animo_populate_by_tag)
