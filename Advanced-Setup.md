@@ -1,8 +1,8 @@
 # Advanced Usage Guide
 
-In your game it may be useful to have a list full of animations from all the characters in your game, or animations with special per-frame callbacks. This guide will cover everything you need to know about these features.
+**Before you start using this Animo functionality, it is *heavily* advised that you create some kind of initialize script at the very beginning of your game to hold all of the animo_init_character() functions if you do not already.**
 
-**You should be putting these functions inside of an init script at your game start. If you have lots of sprites for characters it is generally good practice to do so.**
+In your game it may be useful to have a list full of animations from all the characters in your game, or animations with special per-frame callbacks. This guide will cover everything you need to know about these features.
 
 Let's start with initializing a character. Let's call him **'Bob'**.
 ```GML
