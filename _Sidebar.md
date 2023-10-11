@@ -29,6 +29,6 @@
   * [animo_add_entry](https://github.com/Dappermang/8XLib/wiki/animo_add_entry)
   * [animo_remove_entry](https://github.com/Dappermang/8XLib/wiki/animo_remove_entry)
   * [animo_init_character](https://github.com/Dappermang/8XLib/wiki/animo_init_character)
-  * [animo_tag_exists](https://github.com/Dappermang/8XLib/wiki/animo_tag_exists)
+  * [animo_character_exists](https://github.com/Dappermang/8XLib/wiki/animo_character_exists)
   * [animo_animation_exists](https://github.com/Dappermang/8XLib/wiki/animo_animation_exists)
   * [animo_get_animation](https://github.com/Dappermang/8XLib/wiki/animo_get_animation)
