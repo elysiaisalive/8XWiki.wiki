@@ -1,16 +1,16 @@
-# animo_tag_exists
-## animo_tag_exists( string )
+# animo_character_exists
+## animo_character_exists( string )
 
 This function is used to check whether or not an entry exists in the global map.
 
 ```GML
-animo_tag_exists( tag_key );
+animo_character_exists( tag_key );
 ```
 
 **Example Usage:**
 
 ```GML
-if ( animo_tag_exists( "Character1" ) ) {
+if ( animo_character_exists( "Character1" ) ) {
   // Code Here
 }
 ```
